@@ -1,0 +1,9 @@
+.git
+.env
+node_modules
+dist
+data
+uploads
+npm-debug.log*
+README.md
+INSTALL-WINDOWS.md

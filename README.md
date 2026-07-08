@@ -125,3 +125,26 @@ JUDGE_CARD_NUMBER=شماره کارت
 JUDGE_SHEBA=شماره شبا
 PORT=3001
 ```
+
+## Docker
+
+Build and run:
+
+```sh
+docker compose up --build
+```
+
+Open:
+
+```text
+http://localhost:3001
+```
+
+Runtime data stays on the host through these mounts:
+
+```text
+data/hat-judge-db.json
+uploads/
+```
+
+For deployment, set strong judge passwords and card settings through environment variables or a `.env` file before starting Compose.
