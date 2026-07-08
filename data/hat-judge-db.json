@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "d2d37e30-f347-4652-85b9-8275488a15af",
+      "displayName": "قاضی اول",
+      "username": "judge1",
+      "passwordHash": "ff2e540a4d2e124410131a58353bfe44:a65d4c50aa2422e5b5b8c4f6fa37a1ec30e772338eb782c74e792cb2a26f0eaf0bceefc66267a950a640131a0fcd87252cfcb4579c3f4de6ba3a42e554dac188",
+      "accountType": "judge",
+      "createdAt": "2026-07-07T19:14:18.610Z"
+    },
+    {
+      "id": "f27f3926-652d-4fdf-a8a3-3a21b9ddea1f",
+      "displayName": "قاضی دوم",
+      "username": "judge2",
+      "passwordHash": "5e9e61ed49f8fd294e66892e150c271c:cf1bc247a1e11a7ca0133574fb941d92ec6a8662406fb90d7d28b35169f66a83835270d2d9207b6f9ddd1b07eb861198b7d1b5d6d6a76ed62d4c28ac070d52b3",
+      "accountType": "judge",
+      "createdAt": "2026-07-07T19:14:18.689Z"
+    },
+    {
+      "id": "a2e163d9-5492-41e6-bea4-f4cfc4abed8d",
+      "displayName": "سجاد عابدی",
+      "username": "sajjad",
+      "email": "sajjadabeditame2006@gmail.com",
+      "passwordHash": "28cecc67841d09a1adbbc7a8587e6988:b0c532acf89b43f1436f16f86ed1ab8eb1aed67b72757e764cd35b2a79589d6e1f9f004f6ca46c25bb3ac6737a8551f51d97eba91b5423216c673cde23003d5a",
+      "accountType": "user",
+      "createdAt": "2026-07-07T19:42:41.940Z"
+    },
+    {
+      "id": "cc7c0e65-ad03-4692-bc49-e056090c7335",
+      "displayName": "Sajjad",
+      "username": "sajjadabeditame2006@gmail.com",
+      "email": "sajjad@gmai.com",
+      "passwordHash": "6e05572a11fbcc4f48177728ee203347:7e4e580b19c3355b93d2a965da8ca77271ecb9391360b9bfecca52ec7c01cdd87d872e676d2436a1eb31514f11e6b3d9d87de61c6352a9a4d8a628c20510f1f7",
+      "accountType": "user",
+      "createdAt": "2026-07-07T19:50:58.583Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "884741e13192b6249f2280e043f8c752f2b06ab8ffd117edca3871518aaa347f",
+      "userId": "a2e163d9-5492-41e6-bea4-f4cfc4abed8d",
+      "createdAt": "2026-07-07T19:42:41.940Z",
+      "expiresAt": "2026-07-21T19:42:41.940Z"
+    },
+    {
+      "id": "4b92fabef407b9adab34cc4ded7fe953529fc43a6dd66536c00e6ca0bd90862d",
+      "userId": "cc7c0e65-ad03-4692-bc49-e056090c7335",
+      "createdAt": "2026-07-07T19:50:58.584Z",
+      "expiresAt": "2026-07-21T19:50:58.584Z"
+    },
+    {
+      "id": "b80da9f1e43d566c89113b0d2ccb09f2070c48b979adce92b59e3af667a52d7a",
+      "userId": "d2d37e30-f347-4652-85b9-8275488a15af",
+      "createdAt": "2026-07-07T19:52:56.112Z",
+      "expiresAt": "2026-07-21T19:52:56.112Z"
+    }
+  ],
+  "rooms": []
+}
